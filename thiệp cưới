@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Quảng Cáo Sản Phẩm</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #f5f5f5;
+    }
+    header {
+      background: linear-gradient(90deg, #ff4d4d, #ff9966);
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+      font-size: 40px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #fff;
+      color: #ff4d4d;
+      border-radius: 30px;
+      margin-top: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 10px;
+      border-radius: 10px;
+      display: inline-block;
+      width: 250px;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>SẢN PHẨM HOT 🔥</h1>
+  <p>Giải pháp tốt nhất cho bạn</p>
+  <a href="#contact" class="btn">Mua ngay</a>
+</header>
+
+<section class="section">
+  <h2>Vì sao chọn chúng tôi?</h2>
+  <div class="card">✔ Giá rẻ</div>
+  <div class="card">✔ Chất lượng cao</div>
+  <div class="card">✔ Giao hàng nhanh</div>
+</section>
+
+<section class="section">
+  <h2>Khách hàng nói gì?</h2>
+  <p>"Sản phẩm rất tốt, đáng tiền!"</p>
+  <p>"Mua lần 2 rồi vẫn hài lòng"</p>
+</section>
+
+<section id="contact" class="section">
+  <h2>Liên hệ ngay</h2>
+  <p>Zalo: 0123 456 789</p>
+  <p>Facebook: fb.com/tenban</p>
+</section>
+
+<footer>
+  <p>© 2026 Bản quyền của bạn</p>
+</footer>
+
+</body>
+</html>
